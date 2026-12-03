@@ -78,7 +78,7 @@ form.addEventListener('submit', async (event) => {
 if (navigator.modelContext?.registerTool) {
   navigator.modelContext.registerTool({
     name: 'lookup_merch_tracking',
-    description: '按完整收件手机号查询拉链卫衣、Polo衫、夹克、保温杯、金属徽章、字母项链和CHIC杂志物流单号。',
+    description: '按完整收件手机号查询拉链卫衣、Polo衫、夹克、保温杯、棒球帽、金属徽章、字母项链和CHIC杂志物流单号。',
     inputSchema: {
       type: 'object',
       properties: { phone: { type: 'string', description: '完整收件手机号' } },
